@@ -1,5 +1,7 @@
 # Supernumerary Teeth Detection & Surgical Support
 
+[Literature review, public datasets and proposed KMC study](lit-review.md)
+
 ## Objective
 
 Develop supervised machine-learning models using panoramic dental X-rays to:
