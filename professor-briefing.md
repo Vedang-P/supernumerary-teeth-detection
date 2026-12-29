@@ -1,8 +1,5 @@
 # Supernumerary Teeth Detection and Clinical Support
 
-**Research briefing for discussion with the professor and KMC collaborators**  
-**29 December 2026**
-
 ## Purpose and recommendation
 
 We propose starting with detection and localization of supernumerary teeth on panoramic dental X-rays (OPGs), using established models as baselines and KMC's clinical data for evaluation. An adult-focused study covering both jaws, including posterior sites and multiple teeth, is a candidate direction if KMC has sufficient cases. If enough paired OPG and existing cone-beam CT (CBCT) scans are available, we can study whether OPG-based review can flag patients whose initial tooth count is lower than an independently verified CBCT count. Anatomical position and surgical support are further possibilities, subject to the available clinical data.
@@ -105,4 +102,13 @@ Groups can overlap. Ask for original de-identified OPGs, a matching image-level 
 
 [17] Ari et al., [Evaluation of cone-beam computed tomography images with artificial intelligence](https://pmc.ncbi.nlm.nih.gov/articles/PMC13103123/).
 
-Further project context is available in the repository's [literature review](lit-review.md), [novelty assessment](novelty-assessment.md), [study plan](refined-idea.md) and [KMC request](kmc/KMC-data-request.pdf).
+## Direct dataset links
+
+- Dual-labeled dental dataset: https://www.kaggle.com/datasets/zwbzwb12341234/a-dual-labeled-dataset
+- Merigrad dataset teeth: https://universe.roboflow.com/merigrad-axwqk/dataset-teeth
+- Tespit Teeth: https://universe.roboflow.com/last-solkv/tespit-teeth
+- DENTEX archives: https://huggingface.co/datasets/ibrahimhamamci/DENTEX/tree/main/DENTEX
+- Children's dental panoramic dataset: https://doi.org/10.6084/m9.figshare.21621705.v1
+- Tufts Dental Database: https://tdd.ece.tufts.edu/
+- PanoraDent: https://data.mendeley.com/datasets/2w8ppb94s4/1
+- ToothPix: https://doi.org/10.5281/zenodo.18439233
