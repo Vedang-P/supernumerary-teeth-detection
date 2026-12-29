@@ -2,7 +2,7 @@
 
 ## KMC collaboration
 
-[Professor briefing (PDF)](professor-briefing.pdf) | [Editable briefing](professor-briefing.md)
+[Professor briefing (PDF)](dataset_info_summary.pdf) | [Editable briefing](dataset_info_summary.md)
 
 Start with the [two-page request](kmc/KMC-data-request.pdf) and [aggregate counts sheet](kmc/feasibility-counts.csv). The [collection guide](kmc/README.md) links the blank clinical templates.
 
