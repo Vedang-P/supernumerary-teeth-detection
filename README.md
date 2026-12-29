@@ -2,6 +2,8 @@
 
 ## KMC collaboration
 
+[Professor briefing (PDF)](professor-briefing.pdf) | [Editable briefing](professor-briefing.md)
+
 Start with the [two-page request](kmc/KMC-data-request.pdf) and [aggregate counts sheet](kmc/feasibility-counts.csv). The [collection guide](kmc/README.md) links the blank clinical templates.
 
 The [novelty assessment](novelty-assessment.md) and [current study plan](refined-idea.md) refine the objectives below. The first decision depends on whether paired scans can support a study of missed additional teeth. See the [original literature review and datasets](lit-review.md) and [supplementary search screen](search-screen.csv).
