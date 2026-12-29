@@ -19,7 +19,7 @@ The figures below are reference points, not a common leaderboard. Studies use di
 | [5] Makrygiannakis et al., 2025 | 150 selected OPGs, including 50 supernumerary cases; commercial Diagnocat system. | Supernumerary sensitivity 43.9% versus expert assessment. | Highlights missed findings in a selected cohort. It is not directly comparable to the other research models. |
 | [6] Zheng et al., 2025 | 469 periapical radiographs; Faster R-CNN and YOLOv8 compared with dental residents. | YOLOv8 had higher precision and average precision than Faster R-CNN. | Multiple-tooth AI detection and human comparison have already been studied. Periapical radiographs show a smaller region than OPGs. |
 
-**Evaluation terms.** Sensitivity or recall measures how many true findings are detected. Precision measures how many detected findings are correct. F1 combines precision and recall. Dice and Jaccard measure the overlap of a predicted outline with a reference outline. These metrics describe different tasks and are not interchangeable.
+**Evaluation terms.** Dice and Jaccard measure the overlap of a predicted outline with a reference outline. These metrics describe different tasks and are not interchangeable.
 
 For KMC, the primary detection comparison should use the same held-out patients for every model and report tooth-level recall, false positives per image and the proportion of positive patients for whom all extra teeth were found. Image-level sensitivity and specificity should also be reported. Confidence intervals and results for multiple teeth, jaw region and dentition stage should accompany the estimates where sample sizes permit.
 
@@ -40,11 +40,9 @@ Counts refer to entire datasets, not confirmed supernumerary cases. Access, curr
 
 Public dental data can teach a model general anatomical features. They cannot automatically be treated as negative examples for supernumerary detection when that class was not annotated. Before reuse, check individual-tooth labels, patient overlap, source permissions and the licence. Evaluate whether dental pretraining improves the same baseline on the same KMC test set.
 
-No openly downloadable cohort was verified for this briefing that links OPG, tooth-level CBCT reference, operative approach and outcomes for supernumerary teeth. [15] TSG-GCN is relevant CBCT segmentation code, but its instructions expect users to prepare data; it does not establish such a paired cohort.
-
 ## Proposed directions for KMC
 
-Many AI studies reviewed focus on pediatric mesiodens. Adult full-jaw OPG detection, including posterior and lower-jaw extra teeth, appears less represented in this search and merits further study. This is a provisional assessment, not a systematic count or a claim that no prior work exists. Kuwada et al. studied patients with fully erupted incisors in the upper incisor region [16], and AI detection of extra teeth in different jaw regions has also been studied on CBCT [17].
+Many AI studies reviewed focus on pediatric mesiodens. Adult full-jaw OPG detection, including posterior and lower-jaw extra teeth, appears less represented in this search and merits further study. Kuwada et al. studied patients with fully erupted incisors in the upper incisor region [16], and AI detection of extra teeth in different jaw regions has also been studied on CBCT [17].
 
 An adult-focused study requires enough confirmed positive patients in each intended jaw and region, not merely a large total image count. If KMC has too few adult lower-jaw or posterior cases, include children and adults where available and report age and dentition groups separately, or restrict the primary claim to the adequately represented population and region. Rare subgroups should be described with denominators and uncertainty.
 
@@ -54,7 +52,7 @@ An adult-focused study requires enough confirmed positive patients in each inten
 | OPG undercount | Can an OPG-only system flag cases where a blinded OPG count is lower than the independently assessed CBCT count in the same region? | Linked scans, known CBCT coverage and timing, initial OPG-only reading and separate CBCT review. | Distinctive candidate if enough undercount events exist. CBCT use and multiple-tooth detection already have precedents, so no first claim is made. |
 | Position and surgical support | What anatomical position or clinically useful information can be estimated from OPGs? | Paired scans, agreed 3D measurement protocol and, for surgery, preoperative plans, actual route and follow-up. | An exploratory extension. Historical routes alone do not prove which approach is optimal. |
 
-A CBCT-confirmed tooth may not be localizable on an OPG. Record visible, retrospectively visible, unlocalizable and uncertain findings separately, with clinicians deciding the protocol. The model should not be trained on guessed boxes.
+A CBCT-confirmed tooth may not be localizable on an OPG. Record visible, retrospectively visible, unlocalizable and uncertain findings separately, with clinicians deciding the protocol.
 
 ## Data request and working targets
 
@@ -70,7 +68,7 @@ Ask KMC for availability counts first. These are planning targets, not statistic
 | Surgical records | All available for linked patients. | Assess feasibility of a later planning study. |
 | Later or consecutive cases | Preserve a separate group where available. | More realistic evaluation on patients from the intended clinical setting. |
 
-Groups can overlap. Ask for original de-identified OPGs, a matching image-level spreadsheet, each visible tooth's location and a clinician-reviewed annotation. For paired cases, request the existing CBCT, coverage, scan interval, intervening treatment and prior OPG interpretation where available. For surgical cases, ask for recorded plans, approach, reason, outcome and follow-up. Use institutionally approved data handling. The pilot of 20–30 patients helps test linkage and annotation; it is not sufficient to establish clinical performance.
+Groups can overlap. Ask for original de-identified OPGs, a matching image-level spreadsheet, each visible tooth's location and a clinician-reviewed annotation. For paired cases, request the existing CBCT, coverage, scan interval, intervening treatment and prior OPG interpretation where available. For surgical cases, ask for recorded plans, approach, reason, outcome and follow-up. The pilot of 20–30 patients helps test linkage and annotation; it is not sufficient to establish clinical performance.
 
 ## Proposed plan
 
