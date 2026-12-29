@@ -5,7 +5,7 @@
 
 ## Purpose and recommendation
 
-We propose starting with detection and localization of supernumerary teeth on panoramic dental X-rays (OPGs), using established models as baselines and KMC's clinical data for evaluation. If enough paired OPG and existing cone-beam CT (CBCT) scans are available, we can study whether OPG-based review can flag patients whose initial tooth count is lower than an independently verified CBCT count. Anatomical position and surgical support are further possibilities, subject to the available clinical data.
+We propose starting with detection and localization of supernumerary teeth on panoramic dental X-rays (OPGs), using established models as baselines and KMC's clinical data for evaluation. An adult-focused study covering both jaws, including posterior sites and multiple teeth, is a candidate direction if KMC has sufficient cases. If enough paired OPG and existing cone-beam CT (CBCT) scans are available, we can study whether OPG-based review can flag patients whose initial tooth count is lower than an independently verified CBCT count. Anatomical position and surgical support are further possibilities, subject to the available clinical data.
 
 A supernumerary tooth is an extra tooth. Mesiodens is a type of extra tooth near the upper midline. OPG is a two-dimensional panoramic X-ray; CBCT provides three-dimensional information over the region scanned. CBCT has already been used to confirm mesiodens in prior AI research, so the use of CBCT alone is not a new contribution [1].
 
@@ -47,9 +47,13 @@ No openly downloadable cohort was verified for this briefing that links OPG, too
 
 ## Proposed directions for KMC
 
+Many AI studies reviewed focus on pediatric mesiodens. Adult full-jaw OPG detection, including posterior and lower-jaw extra teeth, appears less represented in this search and merits further study. This is a provisional assessment, not a systematic count or a claim that no prior work exists. Kuwada et al. studied patients with fully erupted incisors in the upper incisor region [16], and AI detection of extra teeth in different jaw regions has also been studied on CBCT [17].
+
+An adult-focused study requires enough confirmed positive patients in each intended jaw and region, not merely a large total image count. If KMC has too few adult lower-jaw or posterior cases, include children and adults where available and report age and dentition groups separately, or restrict the primary claim to the adequately represented population and region. Rare subgroups should be described with denominators and uncertainty.
+
 | Direction | Research question | Data required | Assessment |
 | --- | --- | --- | --- |
-| Full-jaw detection | Can a model find every extra tooth across jaw regions, including multiple and overlapping teeth? | Positive and reviewed negative OPGs, with a box for each visible extra tooth. | Practical first study. Its contribution depends on case diversity, comparisons and results. |
+| Full-jaw detection | Can an adult-focused model find extra teeth across both jaws, including posterior, multiple and overlapping teeth? | Adult positive and reviewed negative OPGs, with a box for each visible extra tooth; retain younger cases for a possible broader study. | Practical first study. Its contribution depends on case diversity, comparisons and results. |
 | OPG undercount | Can an OPG-only system flag cases where a blinded OPG count is lower than the independently assessed CBCT count in the same region? | Linked scans, known CBCT coverage and timing, initial OPG-only reading and separate CBCT review. | Distinctive candidate if enough undercount events exist. CBCT use and multiple-tooth detection already have precedents, so no first claim is made. |
 | Position and surgical support | What anatomical position or clinically useful information can be estimated from OPGs? | Paired scans, agreed 3D measurement protocol and, for surgery, preoperative plans, actual route and follow-up. | An exploratory extension. Historical routes alone do not prove which approach is optimal. |
 
@@ -61,8 +65,9 @@ Ask KMC for availability counts first. These are planning targets, not statistic
 
 | Data | Working target | Purpose |
 | --- | --- | --- |
-| Positive OPGs | Aim for 250 or more unique patients; ideally 500+ if available. | Train and evaluate detection. |
-| Reviewed negative OPGs | Aim for 250 or more unique patients; ideally 500+ if available. | Estimate false alarms and negative performance. |
+| Positive OPGs | Aim for 250 or more unique positive patients across available ages; ideally 500+ if available. Report adult cases separately. | Train and evaluate detection. |
+| Reviewed negative OPGs | Aim for 250 or more unique reviewed negative patients across available ages; ideally 500+ if available. Report adult cases separately. | Estimate false alarms and negative performance. |
+| Adult location breakdown | Request all available; separately count upper and lower jaw, anterior and posterior sites, including midline. | Establish whether a full-jaw adult study is feasible; no validated per-region minimum is set. |
 | Multiple extra teeth | All available, with 30+ as an initial working target. | Analyze missed, overlapping and multiple findings. |
 | Existing paired OPG and CBCT | All available; first determine whether 100+ eligible pairs exist. | Assess feasibility of CBCT-confirmed count and position studies. Undercount-event frequency, coverage and selection determine the final sample requirement. |
 | Surgical records | All available for linked patients. | Assess feasibility of a later planning study. |
@@ -72,7 +77,7 @@ Groups can overlap. Ask for original de-identified OPGs, a matching image-level 
 
 ## Proposed plan
 
-1. **Feasibility and pilot.** Obtain aggregate case counts, review an approved sample, agree on labels and determine whether paired scans and reader assessments can be linked.
+1. **Feasibility and pilot.** Obtain case counts by age, dentition, jaw, location and multiplicity; review an approved sample, agree on labels and determine whether paired scans and reader assessments can be linked.
 2. **Baseline.** Split by patient, hold out a later or separate test cohort where feasible, and train an established detector. Compare a general pretrained model with dental-domain pretraining using the same splits.
 3. **Error analysis.** Compare a full-image baseline with high-resolution regional processing. Inspect missed and falsely detected teeth by multiplicity, dentition stage, image quality and location.
 4. **Select contribution.** If paired cases include enough undercounts, evaluate an OPG-only review flag against clinician confidence and simple detector-based rules at a fixed review workload. Otherwise prioritize detection and reader evaluation.
@@ -95,5 +100,9 @@ Groups can overlap. Ask for original de-identified OPGs, a matching image-level 
 [13] [PanoraDent](https://data.mendeley.com/datasets/2w8ppb94s4/1).  
 [14] [ToothPix](https://doi.org/10.5281/zenodo.18439233).  
 [15] [TSG-GCN repository](https://github.com/GaryNico517/TSG-GCN).
+
+[16] Kuwada et al. (2020), [Deep learning systems for impacted supernumerary teeth in the maxillary incisor region](https://doi.org/10.1016/j.oooo.2020.04.813).
+
+[17] Ari et al., [Evaluation of cone-beam computed tomography images with artificial intelligence](https://pmc.ncbi.nlm.nih.gov/articles/PMC13103123/).
 
 Further project context is available in the repository's [literature review](lit-review.md), [novelty assessment](novelty-assessment.md), [study plan](refined-idea.md) and [KMC request](kmc/KMC-data-request.pdf).
