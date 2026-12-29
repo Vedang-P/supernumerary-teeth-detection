@@ -1,0 +1,1 @@
+patient_id,tooth_id,opg_id,pair_id,region,jaw,side,adjacent_fdi,morphology,eruption,orientation,overlap,certainty,evidence,visibility,cbct_side,buccal_mm,oral_mm,measurement_protocol,measurement_reader,uncertainty_mm

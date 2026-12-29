@@ -1,0 +1,1 @@
+patient_id,procedure_id,days_from_index,plan_before_cbct,plan_after_cbct,route_used,reason_for_change,duration_min,anesthesia,complications,adjacent_injury,followup_days,outcome

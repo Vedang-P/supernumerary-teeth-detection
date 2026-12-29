@@ -1,0 +1,1 @@
+patient_id,image_id,modality,site_code,scanner,age_years,sex,dentition,indication,days_from_index,width_px,height_px,orientation,quality,voxel_mm,reconstructed,sampling_group
